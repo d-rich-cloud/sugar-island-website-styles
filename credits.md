@@ -1,6 +1,6 @@
-# Photo credits, round 2
+# Photo credits
 
-Sugar Island Township website style samples, round 2. These pages are board-only previews, not the live site.
+Sugar Island Township website style samples. These pages are board-only previews, not the live site.
 Photos are placeholders for review. Every photo here is from Wikimedia Commons, the township's own website, or the township's 2018 Master Plan.
 Captions repeat only what the source says. A photo is marked Historical only when its source gives a date.
 
@@ -30,12 +30,12 @@ Captions repeat only what the source says. A photo is marked Historical only whe
 
 ## Where each style uses the photos
 
-- Community Notice Board (Brandi's #1 pick): ferry-sugar-islander-ii-2019.jpg, ferry-algoming-1926-1935.jpg, canoe-st-marys-rapids-c1905.jpg, church-of-our-savior.jpg, community-center-winter.jpg, township-sunset-trees.jpg, deer-in-snow.jpg
-- Civic Classic (Brandi's #2 pick): ferry-at-dock.jpg, soo-locks-ships-c1900.jpg, soo-locks-postcard-1904.jpg, church-of-our-savior.jpg, community-center-sign.jpg, freighter-and-tug.jpg, bald-eagle.jpg
-- Modern Minimal (Brandi's #3 pick): freighters-soo-locks-2014.jpg, rapids-pilot-stereoview-1870s.jpg, ferry-algoming-1926-1935.jpg, township-sunset-reeds.jpg
-- Island Life (New in round 2): ferry-sugar-islander-ii-2019.jpg, church-of-our-savior.jpg, township-sunset-reeds.jpg, deer-in-snow.jpg, geese-and-goslings.jpg, swans.jpg, bald-eagle.jpg, canoe-st-marys-rapids-c1905.jpg, ferry-algoming-1926-1935.jpg
-- Heritage Society (New in round 2): canoe-st-marys-rapids-c1905.jpg, rapids-pilot-stereoview-1870s.jpg, soo-locks-postcard-1904.jpg, ferry-algoming-1926-1935.jpg, soo-locks-ships-c1900.jpg, ferry-sugar-islander-ii-2019.jpg, church-of-our-savior.jpg, community-center-winter.jpg
-- Clean Civic with Photo Band (New in round 2): ferry-sugar-islander-ii-2019.jpg, soo-locks-aerial-2010.jpg, freighters-soo-locks-2014.jpg, church-of-our-savior.jpg, ferry-algoming-1926-1935.jpg, soo-locks-postcard-1904.jpg, neebish-island-from-orbit-2011.jpg
+- Community Notice Board: ferry-sugar-islander-ii-2019.jpg, ferry-algoming-1926-1935.jpg, canoe-st-marys-rapids-c1905.jpg, church-of-our-savior.jpg, community-center-winter.jpg, township-sunset-trees.jpg, deer-in-snow.jpg
+- Civic Classic: ferry-at-dock.jpg, soo-locks-ships-c1900.jpg, soo-locks-postcard-1904.jpg, church-of-our-savior.jpg, community-center-sign.jpg, freighter-and-tug.jpg, bald-eagle.jpg
+- Modern Minimal: freighters-soo-locks-2014.jpg, rapids-pilot-stereoview-1870s.jpg, ferry-algoming-1926-1935.jpg, township-sunset-reeds.jpg
+- Island Life: ferry-sugar-islander-ii-2019.jpg, church-of-our-savior.jpg, township-sunset-reeds.jpg, deer-in-snow.jpg, geese-and-goslings.jpg, swans.jpg, bald-eagle.jpg, canoe-st-marys-rapids-c1905.jpg, ferry-algoming-1926-1935.jpg
+- Heritage Society: canoe-st-marys-rapids-c1905.jpg, rapids-pilot-stereoview-1870s.jpg, soo-locks-postcard-1904.jpg, ferry-algoming-1926-1935.jpg, soo-locks-ships-c1900.jpg, ferry-sugar-islander-ii-2019.jpg, church-of-our-savior.jpg, community-center-winter.jpg
+- Clean Civic with Photo Band: ferry-sugar-islander-ii-2019.jpg, soo-locks-aerial-2010.jpg, freighters-soo-locks-2014.jpg, church-of-our-savior.jpg, ferry-algoming-1926-1935.jpg, soo-locks-postcard-1904.jpg, neebish-island-from-orbit-2011.jpg
 
 ## Notes
 
