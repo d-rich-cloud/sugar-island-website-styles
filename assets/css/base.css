@@ -1,0 +1,294 @@
+/* Shared structure, skip link, and focus. Variant files set the palette. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+  color-scheme: light;
+  scroll-padding-top: 0.5rem;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  background: #fff;
+  color: #1a1a1a;
+}
+
+img,
+svg {
+  max-width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3,
+p,
+ul {
+  overflow-wrap: anywhere;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+}
+
+a {
+  text-underline-offset: 0.15em;
+}
+
+.wrap {
+  width: min(72rem, 100%);
+  margin-inline: auto;
+  padding-inline: 0.75rem;
+}
+
+.skip-link {
+  position: absolute;
+  left: 0.5rem;
+  top: 0.5rem;
+  z-index: 1000;
+  background: #000;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+  outline: 3px solid #000;
+  outline-offset: 2px;
+}
+
+:focus-visible {
+  outline: 3px solid #000;
+  outline-offset: 2px;
+}
+
+main:focus {
+  outline: 3px solid #000;
+  outline-offset: 2px;
+}
+
+.style-sample {
+  margin: 0;
+  padding: 0.5rem 1rem;
+  background: #fff8d6;
+  color: #1a1a1a;
+  border-bottom: 2px solid #1a1a1a;
+}
+
+.style-sample a {
+  color: #1a1a1a;
+}
+
+.header-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding-block: 0.75rem;
+}
+
+.brand {
+  min-width: 0;
+  flex: 1 1 12rem;
+}
+
+.site-name,
+.tagline {
+  margin: 0;
+}
+
+.site-name {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+.menu-toggle {
+  font: inherit;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.4rem 0.9rem;
+  background: #fff;
+  color: #1a1a1a;
+  border: 2px solid #1a1a1a;
+}
+
+#main-menu {
+  display: none;
+  padding-bottom: 0.75rem;
+}
+
+#main-menu.is-open {
+  display: block;
+}
+
+.menu,
+.submenu ul,
+.footer-links,
+.swatches,
+.index-nav {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a,
+.menu summary {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.4rem 0.75rem;
+}
+
+.menu summary {
+  cursor: pointer;
+}
+
+.menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.menu summary::after {
+  content: " +";
+  font-weight: 700;
+}
+
+.submenu[open] > summary::after {
+  content: " –";
+}
+
+.hero-art {
+  display: none;
+  margin: 0;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.55rem 1rem;
+  text-align: center;
+  text-decoration: none;
+  border: 2px solid #1a1a1a;
+  font-weight: 700;
+  flex: 1 1 14rem;
+  max-width: 100%;
+}
+
+.button:hover,
+.button:focus-visible {
+  text-decoration: underline;
+}
+
+@media (min-width: 40rem) {
+  .actions .button {
+    flex: 0 1 auto;
+  }
+}
+
+.section {
+  padding-block: 1rem;
+}
+
+.placeholder,
+.confirm {
+  color: #1a1a1a;
+  background: #fff;
+  border: 2px solid #1a1a1a;
+  padding: 0.1rem 0.35rem;
+  font-weight: 700;
+}
+
+.site-footer {
+  padding-block: 1.25rem;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+}
+
+.footer-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+@media (min-width: 56rem) {
+  .menu-toggle {
+    display: none;
+  }
+
+  #main-menu {
+    display: block;
+  }
+
+  .menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.15rem;
+  }
+
+  .submenu {
+    position: relative;
+  }
+
+  .submenu ul {
+    position: absolute;
+    z-index: 20;
+    left: 0;
+    min-width: 16rem;
+    max-width: calc(100vw - 1rem);
+    padding: 0.35rem;
+    background: #fff;
+    color: #1a1a1a;
+    border: 2px solid #1a1a1a;
+  }
+
+  .menu > li:nth-child(4) .submenu ul {
+    left: auto;
+    right: 0;
+  }
+}
+
+@media (forced-colors: active) {
+  :focus-visible,
+  .skip-link:focus,
+  main:focus {
+    outline: 3px solid Highlight;
+  }
+
+  .button,
+  .menu-toggle {
+    border: 2px solid ButtonText;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

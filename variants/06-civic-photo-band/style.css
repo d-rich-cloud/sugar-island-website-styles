@@ -1,0 +1,66 @@
+/* Clean Civic with Photo Band
+   White header with a cobalt rule, four-photo band, two columns with a notices sidebar. */
+
+:root {
+  --cobalt: #0b4f9c;
+  --cobalt-deep: #083a75;
+  --ink: #14202e;
+  --cloud: #eef2f6;
+  --line: #c3cedb;
+  --muted: #3c4a5a;
+  --sans: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+body.band { background: #fff; color: var(--ink); font-family: var(--sans); }
+body.band h1, body.band h2, body.band .site-name { font-weight: 800; }
+
+body.band .site-header { background: #fff; color: var(--ink); border-top: 0.4rem solid var(--cobalt); border-bottom: 1px solid var(--line); }
+body.band .site-name { color: var(--cobalt); font-size: 1.6rem; letter-spacing: -0.01em; }
+body.band .tagline { color: var(--muted); }
+body.band .site-header a, body.band .site-header summary { color: var(--ink); font-weight: 600; }
+body.band .menu a, body.band .menu summary { border-bottom: 4px solid transparent; }
+body.band .menu a:hover, body.band .menu summary:hover, body.band .menu a[aria-current="page"] { border-bottom-color: var(--cobalt); }
+
+body.band .alert { background: var(--cloud); color: var(--ink); border-bottom: 1px solid var(--line); }
+body.band .alert a { color: var(--cobalt-deep); }
+
+body.band a { color: var(--cobalt-deep); }
+
+/* Photo band */
+body.band .photo-band { display: grid; grid-template-columns: 1fr; gap: 0; background: var(--cloud); border-bottom: 1px solid var(--line); }
+body.band .band-item img { aspect-ratio: 16 / 9; object-fit: cover; width: 100%; height: auto; }
+body.band .band-item figcaption { padding: 0.4rem 0.6rem 0.6rem; color: var(--muted); background: var(--cloud); }
+@media (min-width: 36rem) { body.band .photo-band { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 64rem) { body.band .photo-band { grid-template-columns: repeat(4, 1fr); } body.band .band-item img { aspect-ratio: 4 / 3; } }
+
+body.band .hero { padding-block: 1.5rem 0.5rem; }
+body.band .hero-layout { display: grid; gap: 1rem; align-items: center; }
+body.band h1 { font-size: 2.3rem; margin: 0 0 0.4rem; color: var(--ink); }
+body.band .hero p { font-size: 1.1rem; max-width: 40rem; }
+body.band .button { background: var(--cobalt); color: #fff; border-color: var(--cobalt); border-radius: 0.25rem; }
+body.band .button.secondary { background: #fff; color: var(--cobalt-deep); border-color: var(--cobalt); }
+@media (min-width: 52rem) {
+  body.band .hero-copy { display: grid; grid-template-columns: minmax(0, 1fr) 17rem; column-gap: 2rem; align-items: center; }
+  body.band .hero-copy h1, body.band .hero-copy p { grid-column: 1; }
+  body.band .hero-copy .actions { grid-column: 2; grid-row: 1 / span 2; flex-direction: column; align-items: stretch; }
+}
+
+body.band h2 { font-size: 1.2rem; color: var(--cobalt-deep); margin: 0 0 0.5rem; }
+
+body.band .gallery { padding: 1rem 0 0.5rem; }
+body.band .cards .photo { border: 1px solid var(--line); border-top: 4px solid var(--cobalt); background: #fff; }
+body.band .cards .photo figcaption { padding: 0.5rem 0.7rem 0.7rem; color: var(--muted); }
+
+body.band .layout { display: grid; gap: 1.25rem; padding-block: 0.5rem 2.5rem; }
+body.band .col-main, body.band .col-side { display: grid; gap: 1.25rem; align-content: start; min-width: 0; }
+body.band .col-main .section { background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--cobalt); padding: 1rem 1.15rem; margin: 0; }
+body.band .col-side .section { background: var(--cloud); border: 1px solid var(--line); padding: 1rem 1.15rem; margin: 0; }
+@media (min-width: 56rem) { body.band .layout { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); } }
+
+body.band .tag { border-color: var(--cobalt-deep); color: var(--cobalt-deep); background: #fff; }
+body.band .tag-hist { background: #fff3d1; color: #3a2a00; border-color: #3a2a00; }
+
+body.band .site-footer { background: var(--ink); color: #fff; }
+body.band .site-footer a { color: #fff; }
+body.band .site-footer :focus-visible { outline-color: #fff; }
+body.band .photo-credits { border-top: 1px solid #5b6a7b; margin-top: 1rem; padding-top: 0.75rem; font-size: 0.875rem; }

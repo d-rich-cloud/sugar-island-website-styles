@@ -1,0 +1,132 @@
+/* Modern Minimal
+   White space, sans-serif, short hero with two buttons,
+   and simple quick-action cards. */
+
+:root {
+  --navy: #0e2a47;
+  --ink: #142033;
+  --slate: #3e4c5c;
+  --mist: #f4f7fa;
+  --line: #0e2a47;
+  --paper: #ffffff;
+  --sans: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+body.minimal {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+}
+
+body.minimal .site-header {
+  background: var(--paper);
+  color: var(--ink);
+  border-bottom: 1px solid var(--navy);
+}
+
+body.minimal .site-name {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  font-size: 1.35rem;
+}
+
+body.minimal .tagline {
+  color: var(--slate);
+}
+
+body.minimal .site-header a,
+body.minimal .site-header summary {
+  color: var(--navy);
+}
+
+body.minimal .alert {
+  background: var(--mist);
+  color: var(--ink);
+}
+
+body.minimal .alert a,
+body.minimal a {
+  color: var(--navy);
+}
+
+body.minimal .hero {
+  padding-block: 2.5rem 1rem;
+  max-width: 40rem;
+}
+
+body.minimal h1 {
+  font-size: 2.6rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin: 0 0 0.75rem;
+}
+
+body.minimal .hero p {
+  font-size: 1.125rem;
+  max-width: 38rem;
+}
+
+body.minimal h2 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin-bottom: 0.4rem;
+}
+
+body.minimal .layout {
+  display: grid;
+  gap: 2.25rem;
+  padding-bottom: 3rem;
+}
+
+body.minimal .section {
+  padding: 0;
+  margin: 0;
+}
+
+body.minimal .meetings,
+body.minimal .minutes,
+body.minimal .ferry {
+  background: var(--paper);
+  border: 2px solid var(--navy);
+  padding: 1rem;
+}
+
+body.minimal .button {
+  background: var(--navy);
+  color: #fff;
+  border-color: var(--navy);
+  border-radius: 0;
+}
+
+body.minimal .button.secondary {
+  background: var(--paper);
+  color: var(--navy);
+  border-color: var(--navy);
+}
+
+body.minimal .site-footer {
+  background: var(--mist);
+  color: var(--ink);
+  border-top: 1px solid var(--navy);
+}
+
+body.minimal .site-footer a {
+  color: var(--navy);
+}
+
+@media (min-width: 52rem) {
+  body.minimal .layout {
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem 1rem;
+    row-gap: 2.5rem;
+  }
+
+  body.minimal .hero,
+  body.minimal .taxes,
+  body.minimal .clerk,
+  body.minimal .contact,
+  body.minimal .news,
+  body.minimal .center {
+    grid-column: 1 / -1;
+  }
+}

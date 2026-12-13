@@ -1,0 +1,129 @@
+/* Civic Classic
+   Navy header, gold and burgundy accents, serif headlines,
+   meetings and minutes side by side. */
+
+:root {
+  --navy: #0b2545;
+  --gold: #7a5b00;
+  --gold-on-navy: #f4e4b3;
+  --burgundy: #6e1224;
+  --cream: #f7f4ec;
+  --paper: #ffffff;
+  --ink: #1a1a1a;
+  --alert: #f4e4b3;
+  --serif: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
+  --sans: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+body.civic {
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--sans);
+}
+
+body.civic h1,
+body.civic h2,
+body.civic .site-name {
+  font-family: var(--serif);
+  font-weight: 700;
+}
+
+body.civic .site-header {
+  background: var(--navy);
+  color: #fff;
+  border-bottom: 0.45rem solid var(--gold);
+}
+
+body.civic .tagline {
+  color: var(--gold-on-navy);
+}
+
+body.civic .site-header a,
+body.civic .site-header summary {
+  color: #fff;
+}
+
+body.civic .site-header :focus-visible {
+  outline-color: #fff;
+}
+
+body.civic .alert {
+  background: var(--alert);
+  color: var(--ink);
+  border-bottom: 2px solid var(--gold);
+}
+
+body.civic .alert a {
+  color: var(--navy);
+}
+
+body.civic h1 {
+  font-size: 2.25rem;
+  margin-bottom: 0.35rem;
+}
+
+body.civic h2 {
+  font-size: 1.5rem;
+  color: var(--navy);
+  border-bottom: 2px solid var(--burgundy);
+  padding-bottom: 0.2rem;
+}
+
+body.civic .layout {
+  display: grid;
+  gap: 1rem;
+  padding-block: 1.25rem 2rem;
+}
+
+body.civic .section {
+  background: var(--paper);
+  border: 1px solid var(--navy);
+  border-top: 0.4rem solid var(--burgundy);
+  padding: 1rem 1.1rem;
+  margin: 0;
+}
+
+body.civic a {
+  color: var(--navy);
+}
+
+body.civic .button {
+  background: var(--burgundy);
+  color: #fff;
+  border-color: var(--burgundy);
+}
+
+body.civic .button.secondary {
+  background: var(--navy);
+  color: #fff;
+  border-color: var(--navy);
+}
+
+body.civic .site-footer {
+  background: var(--navy);
+  color: #fff;
+}
+
+body.civic .site-footer a {
+  color: #fff;
+}
+
+body.civic .site-footer :focus-visible {
+  outline-color: #fff;
+}
+
+@media (min-width: 52rem) {
+  body.civic .layout {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  body.civic .hero,
+  body.civic .ferry,
+  body.civic .taxes,
+  body.civic .clerk,
+  body.civic .contact,
+  body.civic .news,
+  body.civic .center {
+    grid-column: 1 / -1;
+  }
+}

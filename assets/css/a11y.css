@@ -1,0 +1,47 @@
+/* Loaded last so contrast locks win over variant styles. */
+
+button.menu-toggle {
+  background: #fff;
+  color: #1a1a1a;
+  border: 2px solid #1a1a1a;
+}
+
+button.menu-toggle:focus-visible {
+  outline: 3px solid #000;
+  outline-offset: 2px;
+}
+
+body .site-header .submenu ul,
+body .site-header .submenu ul a {
+  background: #fff;
+  color: #1a1a1a;
+}
+
+body .site-header .submenu ul a:focus-visible {
+  outline: 3px solid #000;
+  outline-offset: 2px;
+}
+
+.placeholder,
+.confirm {
+  color: #1a1a1a;
+  background: #fff;
+  border: 2px solid #1a1a1a;
+}
+
+body .site-header p.style-sample,
+body .site-header p.style-sample a {
+  background: #fff8d6;
+  color: #1a1a1a;
+}
+
+body .site-header p.style-sample a:focus-visible {
+  outline: 3px solid #000;
+  outline-offset: 2px;
+}
+
+body a.skip-link,
+body a.skip-link:focus {
+  background: #000;
+  color: #fff;
+}

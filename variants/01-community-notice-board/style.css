@@ -1,0 +1,150 @@
+/* Community Notice Board
+   Newspaper masthead, ruled columns, and pinned notice cards. */
+
+:root {
+  --ink: #1a120c;
+  --newsprint: #f6f1e4;
+  --paper: #fffcf6;
+  --stamp: #7a1e2c;
+  --link: #6e1220;
+  --serif: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
+  --sans: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+body.notice {
+  background: var(--newsprint);
+  color: var(--ink);
+  font-family: var(--serif);
+}
+
+body.notice .site-header {
+  background: var(--newsprint);
+  color: var(--ink);
+  text-align: center;
+}
+
+body.notice .header-top {
+  display: block;
+  text-align: center;
+  padding-bottom: 0.25rem;
+}
+
+body.notice .site-name {
+  display: inline-block;
+  font-size: 2.4rem;
+  letter-spacing: 0.01em;
+  border-top: 3px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+  padding: 0.2rem 0.75rem;
+  margin-top: 0.4rem;
+}
+
+body.notice .tagline {
+  font-variant: small-caps;
+  letter-spacing: 0.08em;
+  margin-top: 0.35rem;
+}
+
+body.notice .menu {
+  justify-content: center;
+  border-top: 1px solid var(--ink);
+  border-bottom: 4px double var(--ink);
+}
+
+body.notice .site-header a,
+body.notice .site-header summary {
+  color: var(--ink);
+}
+
+body.notice .alert {
+  background: var(--paper);
+  color: var(--ink);
+  border-block: 3px solid var(--stamp);
+}
+
+body.notice .alert .wrap::before {
+  content: "Notice";
+  display: block;
+  font-family: var(--sans);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--stamp);
+}
+
+body.notice h1 {
+  font-size: 2.1rem;
+  text-align: center;
+}
+
+body.notice h2 {
+  font-family: var(--sans);
+  font-size: 1.2rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--ink);
+  padding-bottom: 0.15rem;
+}
+
+body.notice .layout {
+  display: grid;
+  gap: 0.85rem;
+  padding-block: 1rem 2rem;
+}
+
+body.notice .section {
+  margin: 0;
+  background: var(--paper);
+  border: 1px solid var(--ink);
+  padding: 0.9rem 1rem 1rem;
+}
+
+body.notice .meetings,
+body.notice .news,
+body.notice .ferry {
+  border: 2px solid var(--ink);
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+body.notice a {
+  color: var(--link);
+}
+
+body.notice .button {
+  background: var(--stamp);
+  color: #fff;
+  border-color: var(--stamp);
+  font-family: var(--sans);
+}
+
+body.notice .button.secondary {
+  background: var(--ink);
+  color: #fff;
+  border-color: var(--ink);
+}
+
+body.notice .site-footer {
+  background: var(--ink);
+  color: #fff;
+  font-family: var(--sans);
+}
+
+body.notice .site-footer a {
+  color: #fff;
+}
+
+body.notice .site-footer :focus-visible {
+  outline-color: #fff;
+}
+
+@media (min-width: 52rem) {
+  body.notice .layout {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 1.25rem;
+  }
+
+  body.notice .hero,
+  body.notice .news {
+    grid-column: 1 / -1;
+  }
+}

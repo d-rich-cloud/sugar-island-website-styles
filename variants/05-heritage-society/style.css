@@ -1,0 +1,73 @@
+/* Heritage Society
+   Historical-society look: parchment, walnut and copper, small caps, framed archive photos. */
+
+:root {
+  --parch: #f2e9d6;
+  --paper: #fbf6ea;
+  --walnut: #3a2a1b;
+  --copper: #8a3b12;
+  --slate: #3f5566;
+  --ink: #2a1d12;
+  --serif: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, "Times New Roman", serif;
+}
+
+body.heritage { background: var(--parch); color: var(--ink); font-family: var(--serif); line-height: 1.6; }
+body.heritage h1, body.heritage h2, body.heritage h3, body.heritage .site-name { font-family: var(--serif); font-weight: 700; }
+
+body.heritage .site-header { background: var(--parch); color: var(--ink); border-top: 0.6rem solid var(--walnut); text-align: center; }
+body.heritage .header-top { display: block; padding-bottom: 0.2rem; }
+body.heritage .site-name { font-size: 2.3rem; font-variant: small-caps; letter-spacing: 0.08em; color: var(--walnut); }
+body.heritage .tagline { font-style: italic; color: var(--slate); }
+body.heritage .tagline::before, body.heritage .tagline::after { content: "\2014"; margin-inline: 0.5rem; color: var(--copper); }
+body.heritage .menu { justify-content: center; border-block: 3px double var(--walnut); }
+body.heritage .site-header a, body.heritage .site-header summary { color: var(--walnut); }
+body.heritage .menu a:hover, body.heritage .menu summary:hover { background: #e7dbbf; }
+
+body.heritage .alert { background: var(--walnut); color: var(--parch); }
+body.heritage .alert a { color: #fff; }
+body.heritage .alert :focus-visible { outline-color: #fff; }
+
+body.heritage a { color: var(--copper); }
+
+body.heritage h1 { font-size: 2.3rem; margin: 0 0 0.4rem; color: var(--walnut); }
+body.heritage h2 { font-size: 1.35rem; font-variant: small-caps; letter-spacing: 0.06em; color: var(--copper); margin: 0 0 0.5rem; }
+body.heritage h3 { font-size: 1.05rem; font-style: italic; color: var(--slate); margin: 1rem 0 0.5rem; }
+
+body.heritage .layout { display: grid; gap: 0 2.5rem; padding-block: 1.25rem 2.5rem; }
+body.heritage .section { margin: 0; padding: 1rem 0 1.1rem; border-top: 3px double var(--walnut); background: transparent; }
+
+/* Hero as a framed exhibit plate */
+body.heritage .hero { border-top: 0; }
+@media (min-width: 52rem) {
+  body.heritage .hero-layout { display: grid; grid-template-columns: 1fr 1.1fr; gap: 2rem; align-items: center; }
+}
+body.heritage .hero-photo { background: var(--paper); border: 1px solid var(--walnut); padding: 0.6rem; box-shadow: 0 0 0 4px var(--parch), 0 0 0 5px var(--walnut); }
+body.heritage .hero-photo img { aspect-ratio: auto; }
+body.heritage .hero-photo figcaption { font-style: italic; padding: 0.5rem 0.2rem 0.1rem; }
+
+body.heritage .exhibit { background: var(--paper); border: 1px solid var(--walnut); border-top: 3px double var(--walnut); padding: 1rem 1.1rem 1.25rem; margin-block: 0.5rem 1rem; }
+body.heritage .exhibit .photo { background: var(--parch); border: 1px solid var(--walnut); padding: 0.5rem; }
+body.heritage .exhibit .photo figcaption { font-style: italic; }
+body.heritage .plates { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+body.heritage .plates .photo img { aspect-ratio: 4 / 3; }
+
+body.heritage .button { background: var(--walnut); color: var(--parch); border-color: var(--walnut); font-family: var(--serif); }
+body.heritage .button.secondary { background: var(--paper); color: var(--walnut); border-color: var(--walnut); }
+
+body.heritage .tag { font-variant: small-caps; letter-spacing: 0.04em; border-color: var(--walnut); color: var(--walnut); background: var(--paper); }
+body.heritage .tag-hist { background: #fff3d1; color: #3a2a00; border-color: #3a2a00; }
+
+body.heritage .site-footer { background: var(--walnut); color: var(--parch); }
+body.heritage .site-footer a { color: #fff; }
+body.heritage .site-footer :focus-visible { outline-color: #fff; }
+body.heritage .photo-credits { border-top: 1px solid #8a7660; margin-top: 1rem; padding-top: 0.75rem; font-size: 0.875rem; }
+
+@media (min-width: 52rem) {
+  body.heritage .layout { grid-template-columns: 1fr 1fr; }
+  body.heritage .layout > .hero,
+  body.heritage .layout > .exhibit,
+  body.heritage .layout > .ferry,
+  body.heritage .layout > .taxes,
+  body.heritage .layout > .contact,
+  body.heritage .layout > .news { grid-column: 1 / -1; }
+}

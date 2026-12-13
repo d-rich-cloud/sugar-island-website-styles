@@ -1,0 +1,80 @@
+/* Photos for all six styles. Loaded after each style.css and before a11y.css. */
+
+.photo { margin: 0; }
+.photo img { display: block; width: 100%; height: auto; }
+.photo figcaption { font-size: 0.9rem; line-height: 1.4; padding-top: 0.4rem; }
+
+.tag {
+  display: inline-block;
+  font-family: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.3;
+  padding: 0.05rem 0.4rem;
+  margin-right: 0.3rem;
+  border: 1px solid currentColor;
+  background: #fff;
+  color: #1a1a1a;
+}
+.tag-hist { background: #fff3d1; color: #3a2a00; border-color: #3a2a00; }
+
+.photo-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+}
+.photo-grid .photo img { aspect-ratio: 4 / 3; object-fit: cover; }
+.photo-grid .photo img[width="1200"][height="454"] { object-position: center; }
+
+.layout > .gallery { grid-column: 1 / -1; }
+.layout > .photo-wide { grid-column: 1 / -1; }
+
+.hero-photo img { aspect-ratio: 3 / 2; object-fit: cover; }
+
+/* 1. Community Notice Board: photos pinned on the board */
+body.notice .hero-layout { display: block; }
+body.notice .hero-photo { margin-top: 1rem; border: 1px solid var(--ink); background: #fff; padding: 0.5rem; box-shadow: 5px 5px 0 var(--ink); }
+body.notice .hero-photo img { max-height: 24rem; aspect-ratio: 16 / 9; }
+body.notice .hero-photo figcaption { font-family: var(--sans); }
+body.notice .gallery .photo { background: #fff; border: 1px solid var(--ink); padding: 0.5rem 0.5rem 0.6rem; box-shadow: 4px 4px 0 var(--ink); }
+body.notice .gallery .photo figcaption { font-family: var(--sans); }
+
+/* 2. Civic Classic: photo beside the welcome text, framed gallery */
+@media (min-width: 52rem) {
+  body.civic .hero-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; align-items: center; }
+}
+body.civic .hero-photo { border: 1px solid var(--navy); border-bottom: 0.4rem solid var(--gold); background: #fff; }
+body.civic .hero-photo figcaption { padding: 0.4rem 0.6rem 0.5rem; background: var(--cream); }
+body.civic .gallery .photo { border: 1px solid var(--navy); background: #fff; }
+body.civic .gallery .photo figcaption { padding: 0.4rem 0.6rem 0.6rem; }
+
+/* 3. Modern Minimal: one wide photo, three quiet photos */
+body.minimal .photo-wide .hero-photo img { aspect-ratio: 21 / 9; max-height: 26rem; }
+body.minimal .photo-wide .hero-photo figcaption { color: var(--slate); }
+body.minimal .gallery .photo figcaption { color: var(--slate); }
+body.minimal .tag { border-color: var(--slate); color: var(--slate); }
+body.minimal .tag-hist { color: #3a2a00; border-color: #3a2a00; }
+
+@media (forced-colors: active) {
+  .tag { border: 1px solid CanvasText; }
+}
+
+/* Photo credits block in every footer */
+body .site-footer .photo-credits h2 {
+  color: inherit;
+  font-family: inherit;
+  font-size: 1.1rem;
+  font-variant: normal;
+  letter-spacing: normal;
+  text-transform: none;
+  border: 0;
+  padding: 0;
+  margin: 0 0 0.4rem;
+}
+body .site-footer .photo-credits h2::after { display: none; }
+.photo-credits ul { margin: 0.4rem 0 0; padding-left: 1.2rem; }
+.photo-credits li { margin-bottom: 0.3rem; overflow-wrap: anywhere; }
+.photo-credits p { overflow-wrap: anywhere; }
+
+/* Portrait stereoview: keep the face in frame when cropped to 4:3 */
+.photo img[src$="rapids-pilot-stereoview-1870s.jpg"] { object-position: center 8%; }
